@@ -47,8 +47,10 @@ Configure Departments (Ticket Visibility, Help Desk vs SysAdmins, vs Networking)
 
 
 Configure Teams
-Admin Panel -> Agents -> Teams (Pull Agents from different Departments)
-Online Banking
+<p>Let's create a team consisting of members from different departments called "Online Banking"
+<p>Start by going to Admin Panel -> Agents -> Teams -> Add New Team
+<img width="1242" height="673" alt="image" src="https://github.com/user-attachments/assets/78ba51db-0475-4192-b469-6c1076903bd6" />
+
 
 Allow anyone to create tickets
 Admin Panel -> Settings -> User Settings (UNCHECK: unregistered users can create tickets)
