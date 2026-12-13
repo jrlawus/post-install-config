@@ -40,10 +40,11 @@ Configure Roles (for grouping permissions)
 <img width="1234" height="709" alt="image" src="https://github.com/user-attachments/assets/cd778f99-17e5-45c1-a139-718c3a9e6005" />
 
 
-
 Configure Departments (Ticket Visibility, Help Desk vs SysAdmins, vs Networking)
-Admin Panel -> Agents -> Departments
-SysAdmins
+<p>Let's differentiate between which department has access to certain help desk tickets. We'll create a SysAdmins department for this example.
+<p>To start, go to Admin Panel -> Agents -> Departments -> Add New Department 
+<img width="1244" height="1130" alt="image" src="https://github.com/user-attachments/assets/fbca788d-0997-413e-a9ba-2d1dd3362a8c" />
+
 
 Configure Teams
 Admin Panel -> Agents -> Teams (Pull Agents from different Departments)
