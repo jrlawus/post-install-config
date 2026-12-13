@@ -32,8 +32,14 @@ This tutorial outlines the post-install configuration of the open-source help de
 
 <p>
 Configure Roles (for grouping permissions)
-Admin Panel -> Agents -> Roles
-Supreme Admin
+<p>Let's create a new role called Supreme Admin 
+<p>To start, go to Admin Panel -> Agents -> Roles -> Add New Role
+<img width="1246" height="381" alt="image" src="https://github.com/user-attachments/assets/d810a6cb-02d8-435c-a8e8-a442891bb840" />
+<img width="1236" height="565" alt="image" src="https://github.com/user-attachments/assets/ed057f5e-4448-4084-a625-1c1943abf7a3" />
+<p>Next, we will set the permissions for this newly created role
+<img width="1234" height="709" alt="image" src="https://github.com/user-attachments/assets/cd778f99-17e5-45c1-a139-718c3a9e6005" />
+
+
 
 Configure Departments (Ticket Visibility, Help Desk vs SysAdmins, vs Networking)
 Admin Panel -> Agents -> Departments
