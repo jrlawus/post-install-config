@@ -56,10 +56,15 @@ Allow anyone to create tickets
 <p>Let's say you want end users to create their own tickets, start off by going to Admin Panel -> Settings -> User Settings (UNCHECK: Registration Required: Require registration and login to create tickets 
 <img width="1223" height="685" alt="image" src="https://github.com/user-attachments/assets/ef77f157-7f1e-49e8-a322-2f5af712944d" />
 
-Configure Agents (workers)
-Admin Panel -> Agents -> Add New
+Configure Agents
+<p>Here is the process for adding new employees to the ticketing system.
+<p>Start by going to Admin Panel -> Agents -> Add New
+<img width="1238" height="340" alt="image" src="https://github.com/user-attachments/assets/734ef657-c0f1-499a-9723-067481c78878" />
+<p>Let's name this one:
 Jane (Dept: SysAdmins)
-John (Dept: Support)
+<img width="1228" height="955" alt="image" src="https://github.com/user-attachments/assets/6e3aad50-5e1e-4479-939c-9e65f07d129f" />
+<img width="1236" height="535" alt="image" src="https://github.com/user-attachments/assets/86c9ad38-ca55-4253-a3ef-fa0ccf67e19d" />
+<img width="1232" height="425" alt="image" src="https://github.com/user-attachments/assets/572c22b7-2c74-49be-9305-63f746d066e9" />
 
 Configure Users (customers)
 Agent Panel -> Users -> Add New
