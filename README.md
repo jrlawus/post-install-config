@@ -31,7 +31,7 @@ This tutorial outlines the post-install configuration of the open-source help de
 <h2>Configuration Steps</h2>
 
 <p>
-Configure Roles (for grouping permissions)
+Configure Roles
 <p>Let's create a new role called Supreme Admin 
 <p>To start, go to Admin Panel -> Agents -> Roles -> Add New Role
 <img width="1246" height="381" alt="image" src="https://github.com/user-attachments/assets/d810a6cb-02d8-435c-a8e8-a442891bb840" />
