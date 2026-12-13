@@ -53,8 +53,8 @@ Configure Teams
 
 
 Allow anyone to create tickets
-Admin Panel -> Settings -> User Settings (UNCHECK: unregistered users can create tickets)
-Registration Required: Require registration and login to create tickets 
+<p>Let's say you want end users to create their own tickets, start off by going to Admin Panel -> Settings -> User Settings (UNCHECK: Registration Required: Require registration and login to create tickets 
+<img width="1223" height="685" alt="image" src="https://github.com/user-attachments/assets/ef77f157-7f1e-49e8-a322-2f5af712944d" />
 
 Configure Agents (workers)
 Admin Panel -> Agents -> Add New
